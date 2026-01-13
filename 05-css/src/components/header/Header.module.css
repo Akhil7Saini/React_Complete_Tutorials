@@ -1,0 +1,23 @@
+.header{
+  background-color: lightseagreen;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 5px;
+}
+
+.logo{
+  text-decoration: underline;
+}
+
+.btn{
+  background-color: yellow;
+  width: fit-content;
+  border: 1px soild blue;
+  padding: 10px 20px;
+  border-radius: 5px;
+  margin: 5px;
+  
+}
